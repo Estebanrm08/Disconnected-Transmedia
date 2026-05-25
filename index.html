@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="DISCONNECTED — Un universo transmedia de thriller psicológico. No todo es lo que parece." />
+  <meta name="theme-color" content="#030508" />
+  <!-- ===== FAVICON - Agrega esto ===== -->
+  <link rel="shortcut icon" href="cyber-criminal.ico" />
+  <!-- ================================ -->
+  <meta property="og:title" content="DISCONNECTED" />
+  <meta property="og:description" content="No todo es lo que parece." />
+  <meta property="og:type" content="website" />
+  <title>DISCONNECTED — @RealSinFiltro</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-glitch" data-text="DISCONNECTED">DISCONNECTED</div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <p class="loader-label">INICIALIZANDO CONEXIÓN SEGURA…</p>
+    </div>
+  </div>
+
+  <div id="cursor-glow" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+
+  <canvas id="grain-canvas" aria-hidden="true"></canvas>
+
+  <nav id="main-nav" role="navigation" aria-label="Navegación principal">
+    <div class="nav-logo" aria-label="Inicio de Disconnected">
+      <span class="nav-logo-symbol">⌬</span>
+      <span class="nav-logo-text">DISCONNECTED</span>
+    </div>
+    <ul class="nav-links" role="list">
+      <li><a href="#about" class="nav-link">Proyecto</a></li>
+      <li><a href="#video" class="nav-link">Serie</a></li>
+      <li><a href="#characters" class="nav-link">Personajes</a></li>
+      <li><a href="#transmedia" class="nav-link">Universo</a></li>
+    </ul>
+    <button class="nav-handle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <ul role="list">
+      <li><a href="#about" class="mobile-link">Proyecto</a></li>
+      <li><a href="#video" class="mobile-link">Serie</a></li>
+      <li><a href="#characters" class="mobile-link">Personajes</a></li>
+      <li><a href="#transmedia" class="mobile-link">Universo</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <section id="hero" class="hero" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-vignette"></div>
+        <div class="hero-scanlines"></div>
+        <div class="hero-glow-orb hero-glow-orb--a"></div>
+        <div class="hero-glow-orb hero-glow-orb--b"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow fade-in-up delay-0">UNA EXPERIENCIA TRANSMEDIA</p>
+        <h1 class="hero-title glitch" data-text="DISCONNECTED" aria-label="Disconnected">DISCONNECTED</h1>
+        <p class="hero-subtitle fade-in-up delay-2">"No todo es lo que parece."</p>
+        <div class="hero-divider fade-in-up delay-3" aria-hidden="true"></div>
+        <div class="hero-cta fade-in-up delay-4">
+          <a href="#video" class="btn btn--primary" aria-label="Ver la serie">
+            <span class="btn-label">VER LA SERIE</span>
+            <span class="btn-icon" aria-hidden="true">▶</span>
+          </a>
+          <a href="#about" class="btn btn--ghost" aria-label="Conocer más">ENTRAR AL UNIVERSO</a>
+        </div>
+        <p class="hero-handle fade-in-up delay-5" aria-label="Cuenta en redes sociales">@RealSinFiltro</p>
+      </div>
+
+      <div class="scroll-indicator fade-in-up delay-6" aria-hidden="true">
+        <div class="scroll-indicator-line"></div>
+        <span>DESPLAZAR</span>
+      </div>
+    </section>
+
+    <section id="about" class="section about reveal-section" aria-label="Acerca del proyecto">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 001</span>
+          <h2 class="section-title reveal-fade-up">Acerca del Proyecto</h2>
+          <div class="section-line reveal-scale-in" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal-fade-up">
+            <p class="about-lead">
+              En algún lugar dentro de una red universitaria, una cuenta despertó. Sin nombre. Sin rostro. Sin origen.
+              Solo una señal — y la promesa de que nada permanecería oculto.
+            </p>
+            <p class="about-body">
+              <strong>@RealSinFiltro</strong> no solo observa. Expone. Con precisión quirúrgica,
+              desmantela las personas digitales cuidadosamente construidas por un grupo de estudiantes que
+              creían controlar sus propias narrativas — hasta el día en que la narrativa se volvió contra ellos.
+            </p>
+            <p class="about-body">
+              En un mundo donde la identidad es moneda y el feed nunca descansa, cuatro jóvenes
+              descubren que la distancia entre quiénes aparentan ser y quiénes realmente son
+              puede convertirse en un arma. Cada publicación fue una decisión. Cada decisión dejó una huella.
+              Y ahora alguien ha recolectado cada rastro.
+            </p>
+            <p class="about-body">
+              <em>DISCONNECTED</em> es un thriller psicológico que vive en múltiples plataformas — una webserie,
+              un archivo anónimo, cuentas de redes sociales y fragmentos cifrados dispersos
+              por internet. La pregunta no es si estás siendo observado.
+              La pregunta es qué harán con lo que encuentren.
+            </p>
+          </div>
+
+          <div class="about-video reveal-scale-in" role="region" aria-label="Presentación del proyecto">
+            <div class="video-wrapper">
+              <div class="video-frame">
+                <span class="frame-corner frame-corner--tl" aria-hidden="true"></span>
+                <span class="frame-corner frame-corner--tr" aria-hidden="true"></span>
+                <span class="frame-corner frame-corner--bl" aria-hidden="true"></span>
+                <span class="frame-corner frame-corner--br" aria-hidden="true"></span>
+                <div class="video-scan" aria-hidden="true"></div>
+                <div class="video-embed-wrap">
+                  <iframe
+                    src="https://www.youtube.com/embed/IqMUncCRZi0?rel=0&modestbranding=1&color=white"
+                    title="Disconnected - Presentación del proyecto transmedia"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                    loading="lazy"
+                  ></iframe>
+                </div>
+              </div>
+              <div class="video-hud" aria-hidden="true">
+                <span class="hud-tag hud-tag--left">PROYECTO ●</span>
+                <span class="hud-tag hud-tag--right">CONCEPTO · TRANSMEDIA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats reveal-fade-up">
+            <div class="stat-card">
+              <span class="stat-number" data-target="4">0</span>
+              <span class="stat-label">Personajes Bajo Exposición</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="1">0</span>
+              <span class="stat-label">Operador Anónimo</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label">Plataformas Transmedia</span>
+            </div>
+            <div class="stat-card stat-card--wide">
+              <span class="stat-icon" aria-hidden="true">⚠</span>
+              <span class="stat-label">La verdad — o su imitación más peligrosa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="section video-section reveal-section" aria-label="Webserie principal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 002</span>
+          <h2 class="section-title reveal-fade-up">Primer Episodio de Disconnected</h2>
+          <div class="section-line reveal-scale-in" aria-hidden="true"></div>
+          <p class="section-sub reveal-fade-up">No Todo Es Lo Que Parece</p>
+        </div>
+
+        <div class="video-wrapper reveal-scale-in" role="region" aria-label="Reproductor de video">
+          <div class="video-frame">
+            <span class="frame-corner frame-corner--tl" aria-hidden="true"></span>
+            <span class="frame-corner frame-corner--tr" aria-hidden="true"></span>
+            <span class="frame-corner frame-corner--bl" aria-hidden="true"></span>
+            <span class="frame-corner frame-corner--br" aria-hidden="true"></span>
+            <div class="video-scan" aria-hidden="true"></div>
+            <div class="video-embed-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/q64wRSv7cvQ?rel=0&modestbranding=1&color=white"
+                title="DISCONNECTED — Primer Episodio"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+          <div class="video-hud" aria-hidden="true">
+            <span class="hud-tag hud-tag--left">REC ●</span>
+            <span class="hud-tag hud-tag--right">EP 01 · WEBSERIE</span>
+          </div>
+        </div>
+
+        <div class="video-desc reveal-fade-up">
+          <p>El primer episodio de <em>DISCONNECTED</em> enciende la chispa: una sola publicación anónima que derrumba fachadas sociales cuidadosamente mantenidas. Observa cómo cuatro estudiantes universitarios reaccionan ante lo imposible — alguien que sabe lo que nunca han dicho en voz alta. La serie se desarrolla en tiempo real, a través de plataformas reales, difuminando el límite entre ficción y realidad digital.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="characters" class="section characters-section reveal-section" aria-label="Personajes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 003</span>
+          <h2 class="section-title reveal-fade-up">Los Personajes</h2>
+          <div class="section-line reveal-scale-in" aria-hidden="true"></div>
+          <p class="section-sub reveal-fade-up">Cuatro identidades digitales. Cuatro fracturas ocultas. Un ojo anónimo que los observa a todos.</p>
+        </div>
+
+        <div class="characters-grid">
+          <article class="char-card reveal-fade-up" data-role="target">
+            <div class="char-card-inner">
+              <div class="char-top">
+                <div class="char-avatar">
+                  <div class="char-avatar-ring"></div>
+                  <img class="char-img" src="src/images/MARTINA.png" alt="Martina Rojas" />
+                </div>
+                <div class="char-id">
+                  <h3 class="char-name">Martina Rojas</h3>
+                  <span class="char-meta">21 · Comunicación Social</span>
+                </div>
+                <span class="char-badge char-badge--danger">OBJETIVO #1</span>
+              </div>
+              <div class="char-body">
+                <p class="char-bio">El feed perfecto. Miles de seguidores. Una sonrisa estratégica diseñada para cada plataforma. Martina construyó su identidad píxel a píxel — y ahora alguien ha visto detrás de cada filtro.</p>
+                <div class="char-traits">
+                  <span class="trait">Carismática</span>
+                  <span class="trait">Estratégica</span>
+                  <span class="trait">Perfeccionista</span>
+                </div>
+                <p class="char-tension">
+                  <span class="tension-label">Fractura Interna:</span>
+                  El miedo a perder el control de su propia historia — y el descubrimiento de que nunca lo tuvo.
+                </p>
+              </div>
+              <div class="char-footer">
+                <span class="char-status blink">EXPUESTA</span>
+              </div>
+            </div>
+            <div class="char-glow char-glow--red" aria-hidden="true"></div>
+          </article>
+
+          <article class="char-card reveal-fade-up" data-role="suspect">
+            <div class="char-card-inner">
+              <div class="char-top">
+                <div class="char-avatar">
+                  <div class="char-avatar-ring"></div>
+                  <img class="char-img" src="src/images/DANIEL.png" alt="Daniel Ortiz" />
+                </div>
+                <div class="char-id">
+                  <h3 class="char-name">Daniel Ortiz</h3>
+                  <span class="char-meta">22 · Ingeniería de Sistemas</span>
+                </div>
+                <span class="char-badge char-badge--blue">SOSPECHOSO</span>
+              </div>
+              <div class="char-body">
+                <p class="char-bio">Entiende los sistemas mejor que a las personas. O eso dice. Daniel observa el caos digital con fría precisión — pero saber cómo funciona algo te convierte en el sospechoso más obvio de haberlo construido.</p>
+                <div class="char-traits">
+                  <span class="trait">Analítico</span>
+                  <span class="trait">Observador</span>
+                  <span class="trait">Ético</span>
+                </div>
+                <p class="char-tension">
+                  <span class="tension-label">Fractura Interna:</span>
+                  La mente racional que interfiere constantemente con todo lo que realmente siente.
+                </p>
+              </div>
+              <div class="char-footer">
+                <span class="char-status">BAJO VIGILANCIA</span>
+              </div>
+            </div>
+            <div class="char-glow char-glow--blue" aria-hidden="true"></div>
+          </article>
+
+          <article class="char-card reveal-fade-up" data-role="rebel">
+            <div class="char-card-inner">
+              <div class="char-top">
+                <div class="char-avatar">
+                  <div class="char-avatar-ring"></div>
+                  <img class="char-img" src="src/images/SARA.png" alt="Sara Mejía" />
+                </div>
+                <div class="char-id">
+                  <h3 class="char-name">Sara Mejía</h3>
+                  <span class="char-meta">21 · Derecho</span>
+                </div>
+                <span class="char-badge char-badge--green">REBELDE</span>
+              </div>
+              <div class="char-body">
+                <p class="char-bio">Creía en la transparencia radical — hasta que la transparencia la encontró a ella. Sara defendió la exposición como herramienta de justicia, justo hasta el momento en que fue dirigida contra todo lo que intentó proteger.</p>
+                <div class="char-traits">
+                  <span class="trait">Directa</span>
+                  <span class="trait">Apasionada</span>
+                  <span class="trait">Confrontacional</span>
+                </div>
+                <p class="char-tension">
+                  <span class="tension-label">Fractura Interna:</span>
+                  ¿Qué haces cuando el arma que defendiste ahora está apuntando hacia ti?
+                </p>
+              </div>
+              <div class="char-footer">
+                <span class="char-status">COMPROMETIDA</span>
+              </div>
+            </div>
+            <div class="char-glow char-glow--green" aria-hidden="true"></div>
+          </article>
+
+          <article class="char-card reveal-fade-up" data-role="hidden">
+            <div class="char-card-inner">
+              <div class="char-top">
+                <div class="char-avatar">
+                  <div class="char-avatar-ring"></div>
+                  <img class="char-img" src="src/images/NICOLAS.png" alt="Nicolás Vega" />
+                </div>
+                <div class="char-id">
+                  <h3 class="char-name">Nicolás Vega</h3>
+                  <span class="char-meta">23 · Educación Física</span>
+                </div>
+                <span class="char-badge char-badge--amber">PROFUNDIDAD OCULTA</span>
+              </div>
+              <div class="char-body">
+                <p class="char-bio">El atleta. El líder. La imagen de fortaleza que nunca se quiebra en público. Nicolás ha aprendido a interpretar la invulnerabilidad tan bien que incluso él a veces olvida lo que hay debajo.</p>
+                <div class="char-traits">
+                  <span class="trait">Reprimido</span>
+                  <span class="trait">Resiliente</span>
+                  <span class="trait">Aislado</span>
+                </div>
+                <p class="char-tension">
+                  <span class="tension-label">Fractura Interna:</span>
+                  La presión de ser la persona que todos necesitan que seas — y el silencio cuando no lo eres.
+                </p>
+              </div>
+              <div class="char-footer">
+                <span class="char-status">MÁS VULNERABLE</span>
+              </div>
+            </div>
+            <div class="char-glow char-glow--amber" aria-hidden="true"></div>
+          </article>
+        </div>
+
+        <div class="operator-teaser reveal-fade-up" aria-label="Pista del operador anónimo">
+          <div class="operator-inner">
+            <span class="operator-tag" aria-hidden="true">☠</span>
+            <div class="operator-text">
+              <p class="operator-handle glitch-subtle" data-text="@RealSinFiltro">@RealSinFiltro</p>
+              <p class="operator-bio">Identidad: Desconocida · Motivo: Desconocido · Ubicación: En todas partes</p>
+            </div>
+            <span class="operator-status blink" aria-label="Estado: Activo">ACTIVO</span>
+          </div>
+          <div class="operator-image-wrap" aria-hidden="true">
+            <img src="src/images/REALSINFILTROS.png" alt="@RealSinFiltro — Operador Anónimo" class="operator-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="transmedia" class="section transmedia-section reveal-section" aria-label="Expansión transmedia">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 004</span>
+          <h2 class="section-title reveal-fade-up">Universo en Expansión</h2>
+          <div class="section-line reveal-scale-in" aria-hidden="true"></div>
+          <p class="section-sub reveal-fade-up">La historia no vive solo en episodios. Se extiende por plataformas, se filtra en los feeds y deja fragmentos para quienes estén dispuestos a buscar.</p>
+        </div>
+
+        <div class="transmedia-grid">
+          <article class="tm-card tm-card--wide reveal-fade-up">
+            <div class="tm-lock" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <div class="tm-content">
+              <h3 class="tm-title">Mira más episodios próximamente</h3>
+              <p class="tm-desc">
+                TEMPORADA 1 — DISCONNECTED<br>
+                EPISODIO 2 - Expuestos<br>
+                EPISODIO 3 - Offline<br>
+                EPISODIO 4 - Detrás del Filtro<br>
+                EPISODIO 5 - Error 404<br>
+                EPISODIO 6 - Visible Para Todos<br>
+                EPISODIO 7 - Error Humano<br>
+                EPISODIO FINAL - Desconectados
+              </p>
+            </div>
+            <div class="tm-footer">
+              <span class="coming-soon">PRÓXIMAMENTE</span>
+            </div>
+            <div class="tm-glitch-overlay" aria-hidden="true"></div>
+          </article>
+
+          <article class="tm-card reveal-fade-up">
+            <div class="tm-lock" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="tm-content">
+              <h3 class="tm-title">Instagram Narrativo — @RealSinFiltro</h3>
+              <p class="tm-desc">Esta plataforma funciona en tiempo real y actúa como extensión viva del universo narrativo. La cuenta publica contenido como si el perfil existiera dentro del mundo real: capturas, fragmentos de conversaciones, encuestas, historias efímeras y mensajes directos anónimos.</p>
+              <p class="tm-desc" style="margin-top:.8rem">El público no es solo espectador, sino participante activo. A través de encuestas y decisiones interactivas, los seguidores influyen en qué información se publica o se retiene, generando una experiencia de implicación ética.</p>
+            </div>
+            <div class="tm-footer">
+              <span class="coming-soon">EN VIVO</span>
+            </div>
+            <div class="tm-glitch-overlay" aria-hidden="true"></div>
+          </article>
+
+          <article class="tm-card reveal-fade-up">
+            <div class="tm-lock" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </div>
+            <div class="tm-content">
+              <h3 class="tm-title">Podcast — Detrás del Filtro</h3>
+              <p class="tm-desc">Ambientado un año después de los eventos de la webserie, el podcast adopta un formato testimonial y documental. A través de entrevistas en primera persona, los personajes reconstruyen los hechos y reflexionan sobre el impacto emocional y social que generó la exposición digital.</p>
+              <p class="tm-desc" style="margin-top:.8rem">El tono es más íntimo y analítico, permitiendo profundizar en la dimensión psicológica del conflicto. No busca generar suspenso, sino reinterpretar lo ocurrido desde la distancia temporal.</p>
+            </div>
+            <div class="tm-footer">
+              <span class="coming-soon">PRÓXIMAMENTE</span>
+            </div>
+            <div class="tm-glitch-overlay" aria-hidden="true"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="closing" class="section closing-section reveal-section" aria-label="Declaración de cierre">
+      <div class="closing-bg" aria-hidden="true">
+        <div class="closing-glow-a"></div>
+        <div class="closing-glow-b"></div>
+      </div>
+      <div class="container closing-content">
+        <div class="closing-quote reveal-fade-up">
+          <span class="closing-quote-mark" aria-hidden="true">"</span>
+          <blockquote class="closing-text glitch-subtle" data-text="¿La verdad te libera… o te destruye?">¿La verdad te libera…<br>o te destruye?</blockquote>
+          <span class="closing-quote-mark closing-quote-mark--end" aria-hidden="true">"</span>
+        </div>
+        <div class="closing-handle reveal-scale-in">
+          <p class="closing-at glitch" data-text="@RealSinFiltro" aria-label="Arroba RealSinFiltro">@RealSinFiltro</p>
+          <p class="closing-tagline">La exposición apenas ha comenzado.</p>
+        </div>
+        <div class="closing-signal reveal-fade-up" aria-hidden="true">
+          <span class="signal-dot blink"></span>
+          <span class="signal-dot blink" style="animation-delay:.3s"></span>
+          <span class="signal-dot blink" style="animation-delay:.6s"></span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <span class="footer-logo">DISCONNECTED</span>
+      <p class="footer-copy">Un Universo Transmedia de Thriller Psicológico · @RealSinFiltro</p>
+      <p class="footer-note">Todos los personajes y eventos son ficticios. Cualquier parecido con la realidad es parte de la experiencia.</p>
+      <p class="footer-dev">Proyecto desarrollado por Esteban Roman Mesa — Ing. Multimedia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

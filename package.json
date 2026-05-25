@@ -1,0 +1,13 @@
+{
+  "name": "disconnected-transmedia",
+  "version": "1.0.0",
+  "description": "DISCONNECTED — A psychological thriller transmedia universe. Official web experience.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "build": "echo 'Static site — no build step required.'",
+    "start": "npx serve . -l 3000"
+  },
+  "keywords": ["transmedia", "thriller", "webseries"],
+  "license": "UNLICENSED"
+}
