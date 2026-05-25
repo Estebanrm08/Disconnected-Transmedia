@@ -742,7 +742,7 @@ button { cursor: pointer; background: none; border: none; font: inherit; }
 .scroll-indicator {
   position: absolute;
   bottom: 2.5rem;
-  left: 50%;
+  left: 48%;
   transform: translateX(-50%);
   display: flex;
   flex-direction: column;
@@ -753,6 +753,27 @@ button { cursor: pointer; background: none; border: none; font: inherit; }
   letter-spacing: .3em;
   color: var(--text-muted);
   z-index: 10;
+}
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .scroll-indicator {
+    left: 45%;
+  }
+}
+
+/* Móviles (menos de 768px) */
+@media (max-width: 768px) {
+  .scroll-indicator {
+    left: 40%;
+  }
+}
+
+/* Móviles muy pequeños (menos de 480px) */
+@media (max-width: 480px) {
+  .scroll-indicator {
+    left: 38%;
+  }
 }
 
 .scroll-indicator-line {
